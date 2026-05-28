@@ -1,4 +1,4 @@
-# messlo-whatsapp-login
+# @getmesslo/messlo-whatsapp-login
 
 Client-side TypeScript SDK for implementing **Messlo Login with WhatsApp** in React or Next.js applications.
 
@@ -17,7 +17,7 @@ This package standardizes the flow with strong typing, clear errors, retry handl
 ## Installation
 
 ```bash
-npm install messlo-whatsapp-login
+npm install @getmesslo/messlo-whatsapp-login
 ```
 
 Live-style demo project in this repository:
@@ -199,7 +199,7 @@ router.get("/api/auth/whatsapp-login/events/:sessionId", expressAdapter.eventsRo
 ## Core client usage (framework-agnostic)
 
 ```ts
-import { MessloWhatsAppLoginClient } from "messlo-whatsapp-login";
+import { MessloWhatsAppLoginClient } from "@getmesslo/messlo-whatsapp-login";
 
 const client = new MessloWhatsAppLoginClient({
   basePath: "/api/auth/whatsapp-login"
@@ -219,7 +219,7 @@ const verificationToken = await client.waitForVerification(
 ## React hook usage
 
 ```tsx
-import { useMessloWhatsAppLogin } from "messlo-whatsapp-login/react";
+import { useMessloWhatsAppLogin } from "@getmesslo/messlo-whatsapp-login/react";
 
 function LoginWithWhatsApp() {
   const wa = useMessloWhatsAppLogin({
@@ -266,7 +266,7 @@ function LoginWithWhatsApp() {
 - `displayMode="both"`: show both QR + link
 
 ```tsx
-import { MessloWhatsAppLoginButton } from "messlo-whatsapp-login/react";
+import { MessloWhatsAppLoginButton } from "@getmesslo/messlo-whatsapp-login/react";
 
 <MessloWhatsAppLoginButton
   basePath="/api/auth/whatsapp-login"
@@ -286,7 +286,7 @@ import { MessloWhatsAppLoginButton } from "messlo-whatsapp-login/react";
 If you use the hook and a custom UI, generate QR URL from `waLink`:
 
 ```ts
-import { getWhatsAppQrCodeUrl } from "messlo-whatsapp-login";
+import { getWhatsAppQrCodeUrl } from "@getmesslo/messlo-whatsapp-login";
 
 const qrUrl = getWhatsAppQrCodeUrl(session.waLink, 280);
 ```
@@ -294,7 +294,7 @@ const qrUrl = getWhatsAppQrCodeUrl(session.waLink, 280);
 ## Next.js helper
 
 ```ts
-import { createNextWhatsAppLoginBasePath } from "messlo-whatsapp-login/next";
+import { createNextWhatsAppLoginBasePath } from "@getmesslo/messlo-whatsapp-login/next";
 
 const basePath = createNextWhatsAppLoginBasePath("/api/auth/whatsapp-login");
 // "/api/auth/whatsapp-login"

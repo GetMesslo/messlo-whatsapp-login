@@ -1,5 +1,5 @@
 {
-  "name": "messlo-whatsapp-login",
+  "name": "@getmesslo/messlo-whatsapp-login",
   "version": "0.1.0",
   "description": "Client-side SDK for Messlo Login with WhatsApp (React + Next.js ready).",
   "keywords": [
